@@ -7,9 +7,9 @@ tags:
 lang: en
 ---
 
-# Open ERP - How to override an xml attribute in an xml view
+# OpenERP - How to override an xml attribute in an xml view
 
-A nice feature has been developed in the trunk version of Open ERP.
+A nice feature has been developed in the trunk version of OpenERP.
 It's possible to override an xml attribute of an openerp view with the
 'attributes' position.
 
