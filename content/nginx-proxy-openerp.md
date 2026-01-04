@@ -25,38 +25,37 @@ Warehouse management, Manufacturing, Accounting and Human Resources.
 OpenERP has separate client and server components. XML-RPC interfaces
 are available.
 
-In this study case, we will use the XML-RPC protocol, because it is
-based on the HTTP protocol containing the Host. And if you want to use
-this configuration for the NetRPC protocol, you will have a problem
-because this protocol does not contain the Host.
+In this case study, we will use the XML-RPC protocol because it is based
+on the HTTP protocol, which includes the Host header. If you want to use
+this configuration for the NetRPC protocol, you will encounter a problem
+because this protocol does not include the Host header.
 
 ### Install the OpenERP versions
 
-For that, I suppose you can install OpenERP v5.0 and v6.0 but it's not
-the case, you can read my tutorials for the installation of v6.0 or
-v5.0.
+For this setup, I assume you can install both OpenERP v5.0 and v6.0. If
+not, you can read my tutorials for the installation of v6.0 or v5.0.
 
 - [Installation of OpenERP
   v5.0](/2011/11/02/install_openerp_v5_on_debian_v6)
 - [Installation of OpenERP
   v6.0](/2011/11/02/install_openerp_v6_on_debian_v6)
 
-I will use the installation paths for the rest of my tutorial
+I will use the installation paths for the rest of my tutorial.
 
 **Don't forget to change the port of your instances.**
 
-For v5.0: :
+For v5.0:
 
     ~$ ./openerp-server.py --log-level=debug --no-netrpc --port=9069
 
-For v6.0: :
+For v6.0:
 
     ~$ ./openerp-server.py --log-level=debug --no-netrpc --no-xmlrpcs --xmlrpc-port=10069
 
 ### The configuration
 
-In our study case, we know we use the XML-RPC protocol assigned to the
-port 8069.
+In this case study, we know we use the XML-RPC protocol assigned to port
+8069.
 
 We will use the proxy module of nginx for the solution. In my example, I
 will use the port 9069.

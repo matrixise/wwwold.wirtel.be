@@ -24,20 +24,19 @@ Currently, the community and OpenERP S.A. use LaunchPad to share the
 modules of OpenERP.
 
 The problem with this way of working is that we don't know where a
-module is and if this module is up to date or not. Where are the
-certified modules ? etc\...
+module is or whether it's up to date. Where are the certified modules?
+etc.
 
-I think Loempia can help everybody, because it will be the main
-repository for the modules of OpenERP.
+I think Loempia can help everybody because it will be the main repository
+for OpenERP modules.
 
-With Loempia, you will have the capability to share your modules and
-comments. You could use the tag and rating systems.
+With Loempia, you will be able to share your modules and comments. You
+can use the tag and rating systems.
 
-You will have the capability to make some searchs with some specific
-criteria.
+You will be able to search using specific criteria.
 
-You will be able to look for the modules for the accounting for the
-version 5.0 of a specific contributor.
+You will be able to look for accounting modules for version 5.0 from a
+specific contributor.
 
 Do you want the certified modules for OpenERP 6.0, a small search on
 Loempia and you will get the results.

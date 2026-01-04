@@ -16,10 +16,10 @@ including Sales, CRM, Project management, Warehouse management,
 Manufacturing, Accounting and Human Resources. OpenERP has separate
 client and server components. XML-RPC interfaces are available.
 
-In this study case, we will use the XML-RPC protocol, because it is
-based on the HTTP protocol containing the Host. And if you want to use
-this configuration for the NetRPC protocol, you will have a problem
-because this protocol does not contain the Host.
+In this case study, we will use the XML-RPC protocol because it is
+based on the HTTP protocol, which includes the Host header. If you want
+to use this configuration for the NetRPC protocol, you will encounter a
+problem because this protocol does not include the Host header.
 
 - [OpenERP](http://www.openerp.com)
 
@@ -53,9 +53,9 @@ Using the openerp user:
 
 ### Connect to the server
 
-- You can use the GTK client and you set the right information in the
-  dialog box for the connection
-- You can use this python code
+- You can use the GTK client and set the appropriate information in the
+  connection dialog box
+- You can use this Python code
 
 ```python
 #!/usr/bin/env python

@@ -7,14 +7,14 @@ tags:
   - tools
 ---
 
-# dsmtpd - a SMTP server for debugging
+# dsmtpd - an SMTP server for debugging
 
-Sometimes I have to use a smtp server to check my outgoing emails but I
-don't want to pollute the internet with some useless emails.
+Sometimes I need to use an SMTP server to check my outgoing emails, but I
+don't want to pollute the internet with useless emails.
 
-So in this case, I just developped this small tools for me but you will
-may be interested by this project. I called dsmtpd for debugger smtp
-server (the last 'd' comes from the smtpd python lib)
+In this case, I developed this small tool for myself, but you may be
+interested in this project. I called it dsmtpd, which stands for debugger
+SMTP server (the last 'd' comes from the smtpd Python library).
 
 ## Installation
 
@@ -32,8 +32,8 @@ To use it, it's very simple:
 2013-01-13 14:00:07,346 INFO: Starting SMTP server at 127.0.0.1:1025
 ```
 
-By default the server will run on the port 1025 and on the loopback
-interface. It's pretty easy.
+By default, the server will run on port 1025 on the loopback interface.
+It's pretty easy.
 
 Indeed, there is a small help:
 

@@ -14,13 +14,12 @@ title: To the Python Community, Thank you for the FOSDEM !
 
 In September, I was at [PyConFR 2012](http://pycon.fr/2012) with
 [Ludovic Gasc](http://twitter.com/gmludo) and [Christophe
-Simonis](http://twitter.com/kangol) and we discussed about an
-hypothetical event in Belgium.
+Simonis](http://twitter.com/kangol), and we discussed a hypothetical
+event in Belgium.
 
-I said, and why not at [FOSDEM 2013](http://fosdem.org/2013)?
+I said, "Why not at [FOSDEM 2013](http://fosdem.org/2013)?"
 
-At beginning, Ludovic was thinking of a small joke but in fact it
-wasn't.
+At the beginning, Ludovic thought it was a joke, but it wasn't.
 
 ## First point
 
@@ -39,14 +38,13 @@ But this adventure was not easy to create.
 - Publish the schedule
 - Wait for the [FOSDEM](http://fosdem.org) ;-)
 
-And I just announced this event on [Hacker
-News](http://news.ycombinator.org) This experience was really rewarding.
+I announced this event on [Hacker
+News](http://news.ycombinator.org). This experience was really rewarding,
+and it turned into a great adventure.
 
-And now, it's a great adventure
+## To the Python Community, Thank You!
 
-## To the Python Community, Thank You !
-
-I would like to tell thank you to everybody !
+I would like to say thank you to everybody!
 
 With your presence, this event has been a real great success.
 

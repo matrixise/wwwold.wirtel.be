@@ -13,11 +13,11 @@ tags:
 
 ## Introduction
 
-Yesterday, I have just noted there is logrotate lexer for Pygments. I
-just developed this one for you.
+Yesterday, I noticed there was no logrotate lexer for Pygments, so I
+developed one for you.
 
-If you want to contribute, please a simple Pull Request on the page of
-the project.
+If you want to contribute, please submit a Pull Request on the project
+page.
 
 Here is the repository of the project:
 <git://github.com/matrixise/pylogrotate.git>

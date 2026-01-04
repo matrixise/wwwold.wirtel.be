@@ -12,19 +12,19 @@ title: nginx, gunicorn and Flask
 
 # How to install nginx, gunicorn and Flask
 
-I like to work on my personal project [Caviste](http://www.caviste.be)
-and for the moment, I wanted to use nginx, gunicorn with my Flask
-application. To explain the architecture of my installation, nginx is
-the web server with a cache for the static content (html, css,
-javascript and images). the Flask application will be served by the
-gunicorn webserver; When there is a request, the nginx server
-(front-end) will forward to the gunicorn server for the dynamic content.
+I like to work on my personal project [Caviste](http://www.caviste.be),
+and I wanted to use nginx and gunicorn with my Flask application. To
+explain the architecture of my installation, nginx is the web server
+with a cache for the static content (HTML, CSS, JavaScript and images).
+The Flask application will be served by the gunicorn web server. When
+there is a request, the nginx server (front-end) will forward it to the
+gunicorn server for the dynamic content.
 
 ## Flask
 
-Here is a small project I like to follow, this one has been developped
-by [Armin Ronacher](http://lucuum.pocoo.org). The documentation is
-certainly the best documentation for a project, pragmatic and concise.
+Here is a small project I like to follow. It has been developed by
+[Armin Ronacher](http://lucuum.pocoo.org). The documentation is
+certainly the best documentation for a project: pragmatic and concise.
 The source code is well documented and the developer is the maintainer
 of Werkzeug, Pygments and is in the [Pocoo Team](http://www.pocoo.org).
 
@@ -64,15 +64,15 @@ app.wsgi_app = ProxyFix(app.wsgi_app)
 
 ## Gunicorn
 
-I discovered gunicorn during the [PyConFR 2010](http://www.pycon.fr) at
-Paris, I found this project very cool, because the community is very
-active, and [Benoit Chesneau](http://twitter.com/benoitc) is a good
-evangelist of gunicorn. He wants to create the best
-[WSGI](http://www.wsgi.org) server, the fastest and the simplier to
+I discovered gunicorn during [PyConFR 2010](http://www.pycon.fr) in
+Paris. I found this project very cool because the community is very
+active, and [Benoit Chesneau](http://twitter.com/benoitc) is a great
+evangelist for gunicorn. He wants to create the best
+[WSGI](http://www.wsgi.org) server: the fastest and the simplest to
 configure.
 
-[gunicorn](http://gunicorn.org), written in Python, it's a very
-minimalist web server but its works is well done.
+[gunicorn](http://gunicorn.org), written in Python, is a very
+minimalist web server that does its job well.
 
 ### Installation
 
